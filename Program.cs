@@ -36,4 +36,4 @@ app.MapGet("/", (StockEventCache cache) => Results.Ok(new
     lastError = cache.LastError
 }));
 app.MapHub<StockHub>("/hubs/stocks");
-app.Run("http://localhost:5000");
+app.Run();
